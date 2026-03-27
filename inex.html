@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ku" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بۆ خۆشەویستەکەم تەلار</title>
+    <style>
+        :root {
+            --love-red: #e63946;
+            --soft-pink: #ffafcc;
+            --white: #ffffff;
+            --dark-pink: #a2d2ff;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #fff5f5;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* پیرۆزبایی و جووڵەی دڵەکان */
+        .hearts-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(255,175,204,0.3), rgba(230,57,70,0.4)), 
+                        url('https://images.unsplash.com/photo-1518562180175-34a163b1a9a6?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+            text-align: center;
+        }
+
+        .hero h1 { font-size: 3.5rem; margin-bottom: 10px; animation: heartbeat 1.5s infinite; }
+        
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+
+        /* Sections */
+        .container {
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .love-card {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(230,57,70,0.1);
+            margin-bottom: 30px;
+            border: 2px solid var(--soft-pink);
+            transition: 0.4s;
+            cursor: pointer;
+        }
+
+        .love-card:hover {
+            transform: rotate(-2deg) scale(1.02);
+            background-color: var(--soft-pink);
+            color: white;
+        }
+
+        .surprise-box {
+            background: var(--love-red);
+            color: white;
+            padding: 15px;
+            border-radius: 50px;
+            display: inline-block;
+            margin-top: 20px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .surprise-box:hover {
+            letter-spacing: 2px;
+            background: #b91c1c;
+        }
+
+        /* Gallery/Moments */
+        .moments {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .moment-img {
+            width: 100%;
+            height: 200px;
+            background-color: #ddd;
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-style: italic;
+            border: 5px solid white;
+            box-shadow: var(--shadow);
+        }
+
+        /* Footer */
+        footer {
+            background: #333;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+            margin-top: 100px;
+            border-top: 5px solid var(--love-red);
+        }
+
+        .special-message {
+            font-size: 1.5rem;
+            color: var(--soft-pink);
+            margin-bottom: 15px;
+        }
+
+        .author {
+            font-size: 0.9rem;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="hero">
+        <h1>سڵاو تەلارەکەم ❤️</h1>
+        <p>ئەم ماڵپەڕە بچووکە گوزارشتە لە خۆشەویستییەکی گەورە</p>
+    </div>
+
+    <div class="container">
+        <div class="love-card">
+            <h2>سووپرازی یەکەم: بۆچی تۆ؟ ✨</h2>
+            <p>لێرە بنووسە بۆچی تەلار لای تۆ تایبەتە... بۆ نموونە: چونکە پێکەنینەکانت دنیای من ڕووناک دەکەنەوە.</p>
+        </div>
+
+        <div class="love-card">
+            <h2>نامەیەکی شاراوە 💌</h2>
+            <p>(ماوسەکە بهێنە سەر ئەم کارتە بۆ بینینی نامەکە)</p>
+            <div style="opacity: 0; transition: 0.5s;" class="hidden-msg">
+                <strong>تۆ هەموو ژیانی منی!</strong>
+            </div>
+        </div>
+
+        <h2 style="color: var(--love-red); margin: 40px 0;">یادگارییەکانمان 📸</h2>
+        <div class="moments">
+            <div class="moment-img" style="background: #ffc2d1;">لێرە وێنەیەکی خۆتان دابنێ</div>
+            <div class="moment-img" style="background: #fb6f92;">یەکەم یەکتر بینین</div>
+            <div class="moment-img" style="background: #ff8fab;">جوانترین ڕۆژمان</div>
+        </div>
+
+        <a href="#" class="surprise-box" onclick="alert('تۆ جوانترین دیاری خودایت بۆ من!')">بۆ سووپرازی کۆتایی کلیک لێرە بکە</a>
+    </div>
+
+    <footer>
+        <div class="special-message">
+            پێشکەشە بە <strong>(خۆشەویستەکەم تەلار)</strong> ❤️
+        </div>
+        <div class="author">
+            دروست کراوە لەلایەن <strong>(بەڕێز)</strong>ەوە بە هەموو عەشقێکەوە
+        </div>
+    </footer>
+
+    <script>
+        // کاتێک ماوس دەچێتە سەر کارتی دووەم، نامەکە دەردەکەوێت
+        const card = document.querySelectorAll('.love-card')[1];
+        const msg = document.querySelector('.hidden-msg');
+        card.onmouseover = () => msg.style.opacity = '1';
+        card.onmouseout = () => msg.style.opacity = '0';
+    </script>
+
+</body>
+</html>
